@@ -1,8 +1,8 @@
 A packet object is used to process different content by caching it into a buffer first.
 
-There are use cases where a packet isn't needed, you still need this object to send things trough, just call a Write* method and then send it using Send* methods from the socket object ( unless you're using streaming mode in which case it'll automatically sends after each Write* call ).
+A packet is not always needed, but it is required for writing and reading. To write to the socket, just call a Write* method and then send it using Send* methods from the socket object (e.g. `socket:Send(packet)`, unless you're using streaming mode in which case it will automatically send after each Write* call).
 
-The same applies to receiving using Read* and Receive* methods.
+To receive and read data, first call the Receive method on the socket object (e.g. `socket:Receive()`), and then you can read data by using the Read* functions on the packet.
 
 ### Constructor
 * **BromPacket**( [ _Socket_ ] )
