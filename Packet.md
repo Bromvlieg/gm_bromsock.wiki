@@ -22,6 +22,8 @@ To receive and read data, first call the Receive method on the socket object (e.
 	`Returns the position of the output buffer`
 * **OutSize**()
 	`Returns the size of the output buffer`
+* **SetEndian**( number )
+	`Set's the endian type of the packet`
 
 #### Reading
 * **ReadByte**()
