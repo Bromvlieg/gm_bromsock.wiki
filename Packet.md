@@ -12,6 +12,8 @@ To receive and read data, first call the Receive method on the socket object (e.
 ### Methods
 * **Clear**()
 	`Clears the input and output buffers`
+* **Copy**()
+	`returns a copy of this packet`
 * **InPos**()
 	`Returns the position of the input buffer`
 * **InSize**()
@@ -20,6 +22,8 @@ To receive and read data, first call the Receive method on the socket object (e.
 	`Returns the position of the output buffer`
 * **OutSize**()
 	`Returns the size of the output buffer`
+
+#### Reading
 * **ReadByte**()
 	`Reads a unsigned byte`
 * **ReadDouble**()
@@ -51,6 +55,8 @@ To receive and read data, first call the Receive method on the socket object (e.
 	`Reads a string until delimiter`
 * **ReadUShort**()
 	`Reads a unsigned short`
+
+#### Writing
 * **WriteByte**( number )
 	`Writes a unsigned byte`
 * **WriteDouble**( number )
@@ -63,6 +69,8 @@ To receive and read data, first call the Receive method on the socket object (e.
 	`Writes a string, appending \r\n`
 * **WriteLong**( number )
 	`Writes a signed long`
+* **WritePacket**( packet )
+	`Writes the output buffer of the provided packet into the current one`
 * **WriteSByte**( number )
 	`Writes an signed byte`
 * **WriteShort**( number )
