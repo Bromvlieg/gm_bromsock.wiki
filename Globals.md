@@ -1,8 +1,8 @@
 ### Factory Functions
-* **BromPacket**( [ _Socket_ ] )
-	see [Packet](Packet)
 * **BromSock**( [ protocol ] )
 	see [Socket](Socket)
+* **BromPacket**( [ _Socket_ ] )
+	see [Packet](Packet)
 
 ### Socket Types ( see **BromSock()** )
 * **BROMSOCK_TCP**
